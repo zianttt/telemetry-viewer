@@ -1,0 +1,8 @@
+# Runtime versions for this repo, managed by mise (https://mise.jdx.dev).
+# uv does everything else (venv, dependencies); it uses mise's Python via UV_PYTHON.
+# Keep .python-version in sync: uv falls back to it when mise isn't active.
+[tools]
+python = "3.12"
+
+[env]
+UV_PYTHON = { value = "{{ tools.python.path }}", tools = true }
